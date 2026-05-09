@@ -1,0 +1,38 @@
+# FaceGuard AI — .gitignore
+
+# ── Secrets ─────────────────────────────────────────────────
+.env
+*.env
+config_local.py
+
+# ── Database Files ───────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Evidence / Captured Faces (can be large) ────────────────
+captured_faces/
+known_faces/
+models/
+
+# ── Logs ────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# ── OS ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
